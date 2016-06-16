@@ -30,3 +30,13 @@ Usted es el único capaz de empatizar con las necesidades de los desarrolladores
 Usted ha oído todas las palabras de moda: ágil; melé; la planificación de póquer; kanban; dueño del producto. Usted puede o no puede sobre todo cuidar de ellos. Tal vez usted ha sido quemado en el pasado.
 
 Haciendo ágiles en GitHub no se trata de hilar muy fino en Teoría de la Administración de Proyectos; hay un montón de grandes recursos hacia fuera allí si lo desea. La aplicación de los conceptos básicos ágiles a GitHub ayudará a que sus proyectos funcionen mejor, sin sobrecarga adicional o procedimiento. Y se convertirá en un miembro del equipo mejor ágiles en el proceso. (Porque si te das cuenta o no, es probable que ya parte de un equipo ágil!)
+
+[Imagen]
+
+Al igual que un tablero de mensajes para sus ideas, son cuestiones sistema de seguimiento de tareas de GitHub, que se utiliza para registrar los errores y ámbito de aplicación a las nuevas características. Problemas proporcionan un lugar para hablar de la increíble software que esté construyendo.
+
+Sin embargo, en su estado actual - organizado en una lista - que es difícil de extraer información importante acerca de asuntos en un solo vistazo. No se puede entender fácilmente su progreso o prioridad.
+
+extensión de ZenHub añade una capa crucial de priorización y planificación para cuestiones de GitHub.
+
+Listo para hacer la gestión de proyectos ágiles dentro de GitHub? Sigue leyendo ...
