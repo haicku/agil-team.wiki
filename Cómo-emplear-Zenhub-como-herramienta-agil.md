@@ -28,4 +28,4 @@ Sea honesto consigo mismo, sin embargo: si nunca lo va a hacer, lo mejor es cerr
 ## Pila del Sprint (Backlog) → Problemas con un hito
 
 Su backlog contiene el trabajo que su equipo se ha comprometido a abordar en un hito dado. Su equipo puede colaborar para agregar estimaciones de cuestiones (por tiempo o complejidad), requisitos, y adjuntar un hito. Se aconseja pedir cuestiones verticalmente por prioridad en su reunión ZenHub. Para aclarar aún más las cosas, el uso de la tubería de la nevera (icebox) para "congelar" historias que no son una prioridad, y la tubería 'inbox' para dar prioridad a los problemas de varios hitos.
-Cuando un miembro del equipo está listo para una nueva tarea, simplemente ha de arrastrar la tarea (issue) de .
+Cuando un miembro del equipo está listo para una nueva tarea, simplemente ha de arrastrar la tarea (issue) de la tubería de la tubería Ready a In Progress.
